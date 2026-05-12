@@ -30,7 +30,7 @@ Warning: #FFB400 (Add as custom)
 
 2. Global Typography
 
-Set your Global Font Family to Plus Jakarta Sans.
+Set your Global Font Family to Figtree.
 
 Primary (H1 - Hero):
 
@@ -78,7 +78,7 @@ Line Height: 1.4em
 
 3. Global Buttons
 
-Typography: Plus Jakarta Sans, 16px, 600 Weight
+Typography: Figtree, 16px, 600 Weight
 
 Text Color: #FFFFFF
 
@@ -94,7 +94,7 @@ Hover Animation Transition: 0.25s
 
 Note: Use these for standard forms (login/contact). The Pill-shaped search bar will be built manually as a custom component.
 
-Typography: Plus Jakarta Sans, 16px, 400 Weight
+Typography: Figtree, 16px, 400 Weight
 
 Text Color: #222222
 
